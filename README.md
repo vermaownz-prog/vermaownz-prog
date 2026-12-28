@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I am Ojasvi Verma
+M.Sc Chemistry (Organic), DTU, Graduating June 2027
+B.Sc Life Sciences, Shivaji College, University of Delhi
 
-<!--
-**vermaownz-prog/vermaownz-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Research Interest
+Computational Chemistry, AI/ML for Molecular Design, Cheminformatics
 
-Here are some ideas to get you started:
+## Current Project
+Design, Synthesis and Computational Investigation of Natural-Product-Inspired Heterocyclic Derivatives (Chromene Synthesis)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications - IIT Delhi
+- AI and Machine Learning for Industry, Yardi School of AI
+- Data Science and Decision Science
+
+## Skills
+Organic Synthesis, Spectroscopy, Python, Machine Learning
